@@ -34,7 +34,7 @@
     "**/*.tsx",
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts"
-  ],
+, "components/presentation/slides/Slideresources.jsx"  ],
   "exclude": [
     "node_modules"
   ]

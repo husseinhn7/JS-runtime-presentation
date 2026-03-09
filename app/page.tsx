@@ -24,16 +24,18 @@ const slides = [
 
   { component: Slide01_Runtime, title: "Runtime" },
   { component: Slide01_RuntimeEnvs, title: "Runtime Environments" },
-  { component: Slide02_CallStack, title: "Call Stack" },
   { component: Slide02_RuntimeComponents, title: "Runtime Components" },
+
+  { component: Slide02_CallStack, title: "Call Stack" },
   { component: Slide03_ExecutionContext, title: "Execution Context" },
   { component: Slide04_Interactive, title: "Interactive" },
+  { component: SlideQuestion_SyncAsync, title: "Sync vs Async Question" },
+
   { component: Slide05_Async, title: "Async" },
   { component: Slide06_EventLoop, title: "Event Loop" },
   { component: Slide07_AsyncSim, title: "Async Simulation" },
   { component: Slide09_EventLoop, title: "Event Loop (continued)" },
   { component: Slide10_Queues, title: "Queues" },
-  { component: SlideQuestion_SyncAsync, title: "Sync vs Async Question" },
 ];
 
 export default function Home() {
