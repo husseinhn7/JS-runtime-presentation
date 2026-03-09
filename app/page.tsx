@@ -17,6 +17,7 @@ import Slide10_Queues from "@/components/presentation/slides/Slide10_Queues";
 import SlideObjectives from "@/components/presentation/slides/SlideObjectives";
 import SlideQuestion_SyncAsync from "@/components/presentation/slides/SlideQuestion_SyncAsync";
 import NavigationControls from "@/components/presentation/NavigationControls";
+import Slideresources from "@/components/presentation/slides/Slideresources";
 
 const slides = [
   { component: Slide00_Title, title: "Title" },
@@ -33,9 +34,11 @@ const slides = [
 
   { component: Slide05_Async, title: "Async" },
   { component: Slide06_EventLoop, title: "Event Loop" },
+  { component: Slide10_Queues, title: "Queues" },
+
   { component: Slide07_AsyncSim, title: "Async Simulation" },
   { component: Slide09_EventLoop, title: "Event Loop (continued)" },
-  { component: Slide10_Queues, title: "Queues" },
+  { component: Slideresources, title: "Resources" }
 ];
 
 export default function Home() {

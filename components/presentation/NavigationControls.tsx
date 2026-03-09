@@ -16,7 +16,7 @@ export default function NavigationControls({
   onGoToSlide,
 }: NavigationControlsProps) {
   return (
-    <div className="fixed bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-3 w-full px-4">
+    <div className="fixed bottom-0 left-1/2 -translate-x-1/2 flex flex-col items-center gap-3 w-full px-4">
       {/* Progress Bar */}
       <div className="w-full max-w-md h-1 bg-card/50 rounded-full overflow-hidden border border-border/50">
         <div
@@ -26,7 +26,7 @@ export default function NavigationControls({
       </div>
 
       {/* Main Controls */}
-      <div className="flex items-center gap-4 bg-card/80 backdrop-blur-sm border border-border rounded-full px-6 py-3">
+      <div className="flex items-center gap-4 bg-card/80 backdrop-blur-sm border border-border rounded-full px-3 py-2">
         {/* Previous Button */}
         <button
           onClick={onPrev}
